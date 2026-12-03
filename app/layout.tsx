@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://andrefelipebarros.com"),
 
-  title: "André Felipe | Full Stack Developer",
+  title: "André Felipe | Portfolio",
 
   description:
     "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://andrefelipebarros.com/",
     siteName: "André Felipe | Portfolio",
-    title: "André Felipe | Full Stack Developer",
+    title: "André Felipe | Portfolio",
     description:
       "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
     locale: "en_US",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "André Felipe | Full Stack Developer",
+    title: "André Felipe | Portfolio",
     description:
       "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
   },
