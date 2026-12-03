@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title: "André Felipe | Portfolio",
 
   description:
-    "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+    "I started exploring programming at 13, creating Minecraft mods in Java on my phone before I even had a PC. Here you'll find my projects, experiences, and what I'm building along the way.",
 
   openGraph: {
     type: "website",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: "André Felipe | Portfolio",
     title: "André Felipe | Portfolio",
     description:
-      "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+      "I started exploring programming at 13, creating Minecraft mods in Java on my phone before I even had a PC. Here you'll find my projects, experiences, and what I'm building along the way.",
     locale: "en_US",
   },
 
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "André Felipe | Portfolio",
     description:
-      "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+      "I started exploring programming at 13, creating Minecraft mods in Java on my phone before I even had a PC. Here you'll find my projects, experiences, and what I'm building along the way.",
   },
 };
 
