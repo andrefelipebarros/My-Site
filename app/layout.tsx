@@ -18,9 +18,29 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "André Felipe | Portfolio",
+  metadataBase: new URL("https://andrefelipebarros.com"),
+
+  title: "André Felipe | Full Stack Developer",
+
   description:
-    "Full Stack Developer with 2+ years of experience building scalable web applications. Java, Spring Boot, Quarkus, Angular, Python, Node.js, AWS.",
+    "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+
+  openGraph: {
+    type: "website",
+    url: "https://andrefelipebarros.com/",
+    siteName: "André Felipe | Portfolio",
+    title: "André Felipe | Full Stack Developer",
+    description:
+      "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "André Felipe | Full Stack Developer",
+    description:
+      "Full Stack Developer focused on Java, Spring Boot, and Angular, with experience building web applications, REST APIs, and process automations using Python, AWS, and Docker.",
+  },
 };
 
 export const viewport: Viewport = {
